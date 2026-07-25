@@ -522,7 +522,22 @@ margin:0 5px;
 
 }
 
+.nav-links a{
 
+color:#111;
+
+font-weight:bold;
+
+margin:0 10px;
+
+}
+
+
+.nav-links a:hover{
+
+color:#6D28D9;
+
+}
 
 .language-switch a:hover{
 
@@ -555,7 +570,7 @@ rgba(0,0,0,0.45)
 ),
 
 
-url("hero3.jpg")
+url("hero.jpg")
 
 center/cover no-repeat;
 
@@ -1074,41 +1089,64 @@ MOBILE
 @media(max-width:700px){
 
 
-.hero h1{
+/* 手机导航优化 */
 
+nav{
 
-font-size:40px;
+flex-direction:column;
 
+padding:15px 20px;
 
-}
-
-
-
-.hero h2{
-
-
-font-size:24px;
-
+gap:15px;
 
 }
 
 
+
+/* Logo */
 
 .logo{
 
-
 font-size:22px;
-
 
 }
 
 
 
-.title{
+/* 导航链接 */
+
+.nav-links{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:12px;
+
+width:100%;
+
+}
 
 
-font-size:34px;
 
+.nav-links a{
+
+font-size:14px;
+
+margin:0;
+
+}
+
+
+
+
+/* 语言 */
+
+.language-switch{
+
+margin-top:5px;
 
 }
 
@@ -1135,6 +1173,10 @@ font-size:34px;
 NAVIGATION
 ===================== -->
 
+<!-- =====================
+NAVIGATION
+===================== -->
+
 
 <nav>
 
@@ -1144,11 +1186,53 @@ NAVIGATION
 
 <img 
 src="logo.png" 
-alt="XIÈXIE logo of XIEXIE Inc.">
+alt="XiÈXiE logo of XIEXIE Inc.">
+
+
+XiÈXiE
+
+
+</div>
 
 
 
-XIÈXIE
+
+<div class="nav-links">
+
+
+
+
+
+<a href="./about/">
+
+About
+
+</a>
+
+
+
+<a href="./founder/">
+
+Founder
+
+</a>
+
+
+
+<a href="./services/">
+
+Services
+
+</a>
+
+
+
+<a href="./contact/">
+
+Contact
+
+</a>
+
 
 
 </div>
@@ -1184,8 +1268,8 @@ EN
 </div>
 
 
-</nav>
 
+</nav>
 
 
 
@@ -1225,7 +1309,7 @@ When You Don't Know
 <br>
 
 
-Start with XIÈXIE.
+Start with XiÈXiE.
 
 
 <br><br>
@@ -1311,7 +1395,7 @@ That's why we're here.
 
 <img
 
-src="hero.jpg"
+src="hero3.jpg"
 
 alt="XIÈXIE brand by XIEXIE Inc."
 
@@ -1346,8 +1430,10 @@ Our Mission
 Our success comes when help is no longer needed.
 
 </h2>
-
-
+<br>
+We don't create dependence.
+<br>
+We create confidence, connection, and independence.
 
 
 <br><br>
@@ -1382,7 +1468,7 @@ background:#F7F3EA;
 
 <h2 class="title">
 
-How XIEXIE Helps
+How XiÈXiE Helps
 
 </h2>
 
@@ -1593,15 +1679,15 @@ to move forward.
 font-size:24px;
 font-weight:normal;
 ">
-<br><br>
+<br>
 
-—— XIÈXIE
+
 
 </span>
 
 </p>
 
-
+</section>
 
 
 
@@ -1616,7 +1702,7 @@ JOIN XIEXIE
 
 <h2 class="title">
 
-Join XIÈXIE
+Join XiÈXiE
 
 </h2>
 
@@ -1648,6 +1734,8 @@ Volunteer
 Share skills.
 <br>
 Create impact.
+<br>
+Join our global network.
 </p>
 
 
@@ -1682,7 +1770,7 @@ Share resources.
 <br>
 Create opportunities.
 </p>
-
+Build meaningful collaboration.
 
 
 </div>
@@ -1716,7 +1804,7 @@ Build connections.
 <br>
 Find possibilities.
 </p>
-
+Help people move forward.
 
 
 </div>
@@ -1765,7 +1853,7 @@ Founder: Shengzhe Wang
 
 </p>
 
-
+Connecting People, Information & Opportunities
 
 
 
@@ -1774,18 +1862,6 @@ margin-top:10px;
 ">
 
 
-<a href="mailto:xiexieinc@outlook.com"
-style="
-color:rgba(255,255,255,0.85);
-text-decoration:none;
-">
-
-xiexieinc@outlook.com
-
-</a>
-
-
-</p>
 
 
 
@@ -1802,7 +1878,7 @@ font-weight:normal;
 ">
 
 
-Follow XIEXIE Inc.
+
 
 
 </h4>
@@ -1810,6 +1886,11 @@ Follow XIEXIE Inc.
 
 
 
+<a href="mailto:xiexieinc@outlook.com">
+
+Email
+
+</a>
 
 
 <a href="https://www.linkedin.com/company/xiexie/"
@@ -1856,12 +1937,7 @@ YouTube
 
 
 
-<a href="https://github.com/XIEXIEInc"
-target="_blank">
 
-GitHub
-
-</a>
 
 
 
